@@ -38,3 +38,7 @@ File: Vrinda Store Data Analysis.xlsx
 Conclusion
 
 This project demonstrates…
+
+## 📊 Project Dashboard
+
+[Vrinda Store Dashboard](vrinda-store-dashboard.png)
