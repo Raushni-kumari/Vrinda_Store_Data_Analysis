@@ -41,4 +41,4 @@ This project demonstrates…
 
 ## 📊 Project Dashboard
 
-[Vrinda Store Dashboard](vrinda-store-dashboard.png)
+[Vrinda Store Dashboard]https://github.com/Raushni-kumari/Excel_Vrinda_Store_Data_Analysis.git
